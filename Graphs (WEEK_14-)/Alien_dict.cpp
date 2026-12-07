@@ -8,7 +8,7 @@ using namespace std;
 //Approach- Take two two pairs and find which alphabet come first and make the Directed graph of this
 //Then it's topo sort will be ur answer
 
-// When the order is not possible - 1) abcd appear before the abc 2) Cyclic dependency abc,bad,adc
+// When the order is not possible - 1) abcd appear before the abc 2) Cyclic dependency abc,bad,adc 
 class solution{
 
     public:
