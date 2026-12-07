@@ -7,11 +7,11 @@ using namespace std;
 class BFS{
     public:
     //Function to return BFS of given graph
-    vector<int> bfsOfGraph(int V, vector<int> adj[]) {
+    vector<int> bfsOfGraph(int V, vector<int> adj[]) { //V is the no. of node here
         vector<int> bfs;
         vector<int> vis(V,0);
         queue<int> q;
-        q.push(0);
+        q.push(0); // 0 if it's starting from 0 else take vo digit jis se tume start kerna h
         vis[0]=1;
         while(!q.empty()){
             int node=q.front();
