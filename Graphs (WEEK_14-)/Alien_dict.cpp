@@ -40,6 +40,8 @@ class solution{
         return t_sort;
     }
     public:
+    // N= No. of elements in the dict
+    // K= No. of alphabets used in this
     string findOrder(string dict[], int N, int K){
         // make graph
         vector<int>adj[K];
