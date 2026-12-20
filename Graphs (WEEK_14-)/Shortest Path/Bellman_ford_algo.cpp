@@ -12,7 +12,8 @@ class Solution{
         //V*E
         //Relax all the edges N-1 times sequentially
         for(int i=0;i<V-1;i++){
-            for(auto it:edges){
+            for(vector<vector<int>>::size_type i = 0; i < edges.size(); ++i){
+                const auto& it = edges[i];
                 int u=it[0];
                 int v=it[1];
                 int wt=it[2];
@@ -22,7 +23,8 @@ class Solution{
         //Nth relaxation to check negative cycle
         //On Nth iteration the relaxation will be done nd if the dist[] arrays get reduce
         //i.e,Negative cycle is present
-        for(auto it:edges){
+        for(vector<vector<int>>::size_type i = 0; i < edges.size(); ++i){
+            const auto& it = edges[i];
             int u=it[0];
             int v=it[1];
             int wt=it[2];
